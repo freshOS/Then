@@ -14,7 +14,7 @@
 fetchUserId().then { id in
     print("UserID : \(id)")
 }.onError { e in
-    print("An error occured : \(e)")
+    print("An error occurred : \(e)")
 }.finally {
     print("Everything is Done :)")
 }
@@ -84,7 +84,7 @@ fetchUserId()
 fetchUserId().then { id in
     print("UserID : \(id)")
 }.onError { e in
-    print("An error occured : \(e)")
+    print("An error occurred : \(e)")
 }.finally {
     print("Everything is Done :)")
 }
@@ -174,7 +174,7 @@ Note that `onError` and `finally` also have their non-starting counterparts : `r
 
 ### Returning a rejecting promise
 
-Oftetimes we need to return a rejecting promise as such :
+Oftentimes we need to return a rejecting promise as such :
 
 ```swift
 return Promise { _, reject in
@@ -245,7 +245,7 @@ fetchUserAge()
 
 .validate(withError: MyError.defaultError, { $0 > 18 })`
 ```
-A failed validation will retrun a `PromiseError.validationFailed` by default.
+A failed validation will return a `PromiseError.validationFailed` by default.
 
 #### Retry
 
@@ -331,7 +331,7 @@ func fetch(userId: String?) -> Promise<Void> {
 Unwrap will fail the promise chain with `unwrappingFailed` error in case of a nil value :)
 
 ### AsyncTask
-`AsyncTask` and `Async<T>` typealisases are provided for those of us who think that Async can be clearer than `Promise`.
+`AsyncTask` and `Async<T>` typealiases are provided for those of us who think that Async can be clearer than `Promise`.
 Feel free to replace `Promise<Void>` by `AsyncTask` and `Promise<T>` by `Async<T>` wherever needed.  
 This is purely for the eyes :)
 
